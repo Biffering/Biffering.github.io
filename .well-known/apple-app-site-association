@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H274M3J3PV.com.James.ZodiacSynastry"],
+        "components": [
+          { "/": "/zodiac-match/c/*", "comment": "Compare links" }
+        ]
+      }
+    ]
+  }
+}
